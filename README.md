@@ -234,9 +234,10 @@ report = generate_risk_report(scenario, spec, battery_spec, swap_spec, r=0.04)
 print(format_report_text(report))
 ```
 
-No pre-computed valuation numbers are included in this README: run the
-snippets above (or the test suite) to see real output from this code on
-your machine.
+The only valuation numbers in this README are the tolling agreement figures
+above ($41.6M against $48.2M with perfect foresight), and
+`tests/test_readme_numbers.py` recomputes them at these settings. Run the
+snippets for everything else.
 
 ## Known simplifications (disclosed, not hidden)
 
